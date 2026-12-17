@@ -1,19 +1,19 @@
 [
   {
     "region": "Belconnen",
-    "last_run": "17 Dec 2026 04:33 AM",
+    "last_run": "18 Dec 2026 04:33 AM",
     "allhomes_count": 26,
     "zango_count": 0,
-    "new_count": 0,
+    "new_count": 1,
     "dropped_count": 0,
-    "removed_count": 4,
+    "removed_count": 1,
     "listing_count": 26,
     "mapped_count": 26,
     "missing_coordinates": 0
   },
   {
     "region": "Gungahlin",
-    "last_run": "17 Dec 2026 04:46 AM",
+    "last_run": "18 Dec 2026 04:46 AM",
     "allhomes_count": 17,
     "zango_count": 0,
     "new_count": 0,
