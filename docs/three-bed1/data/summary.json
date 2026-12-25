@@ -1,31 +1,31 @@
 [
   {
     "region": "Belconnen",
-    "last_run": "25 Dec 2026 03:04 AM",
+    "last_run": "26 Dec 2026 03:04 AM",
     "allhomes_count": 34,
     "zango_count": 0,
     "new_count": 0,
     "dropped_count": 0,
-    "removed_count": 1,
+    "removed_count": 0,
     "listing_count": 29,
     "mapped_count": 29,
     "missing_coordinates": 0
   },
   {
     "region": "Gungahlin",
-    "last_run": "25 Dec 2026 03:24 AM",
+    "last_run": "26 Dec 2026 03:24 AM",
     "allhomes_count": 41,
     "zango_count": 0,
     "new_count": 0,
     "dropped_count": 0,
-    "removed_count": 1,
+    "removed_count": 0,
     "listing_count": 38,
     "mapped_count": 38,
     "missing_coordinates": 0
   },
   {
     "region": "North Canberra",
-    "last_run": "25 Dec 2026 03:40 AM",
+    "last_run": "26 Dec 2026 03:41 AM",
     "allhomes_count": 6,
     "zango_count": 0,
     "new_count": 0,
@@ -37,19 +37,19 @@
   },
   {
     "region": "South Canberra",
-    "last_run": "25 Dec 2026 03:57 AM",
+    "last_run": "26 Dec 2026 03:57 AM",
     "allhomes_count": 5,
     "zango_count": 0,
     "new_count": 0,
     "dropped_count": 0,
-    "removed_count": 1,
+    "removed_count": 0,
     "listing_count": 5,
     "mapped_count": 5,
     "missing_coordinates": 0
   },
   {
     "region": "Weston Creek",
-    "last_run": "25 Dec 2026 04:47 AM",
+    "last_run": "26 Dec 2026 04:48 AM",
     "allhomes_count": 5,
     "zango_count": 0,
     "new_count": 0,
@@ -61,7 +61,7 @@
   },
   {
     "region": "Woden Valley",
-    "last_run": "25 Dec 2026 04:31 AM",
+    "last_run": "26 Dec 2026 04:32 AM",
     "allhomes_count": 10,
     "zango_count": 0,
     "new_count": 0,
@@ -73,7 +73,7 @@
   },
   {
     "region": "Molonglo Valley",
-    "last_run": "25 Dec 2026 04:14 AM",
+    "last_run": "26 Dec 2026 04:15 AM",
     "allhomes_count": 20,
     "zango_count": 0,
     "new_count": 0,
@@ -85,7 +85,7 @@
   },
   {
     "region": "Tuggeranong",
-    "last_run": "25 Dec 2026 05:05 AM",
+    "last_run": "26 Dec 2026 05:05 AM",
     "allhomes_count": 15,
     "zango_count": 0,
     "new_count": 0,
@@ -97,14 +97,14 @@
   },
   {
     "region": "Queanbeyan",
-    "last_run": "25 Dec 2026 05:20 AM",
-    "allhomes_count": 0,
+    "last_run": "26 Dec 2026 05:24 AM",
+    "allhomes_count": 28,
     "zango_count": 0,
     "new_count": 0,
     "dropped_count": 0,
-    "removed_count": 29,
-    "listing_count": 0,
-    "mapped_count": 0,
+    "removed_count": 0,
+    "listing_count": 23,
+    "mapped_count": 23,
     "missing_coordinates": 0
   }
 ]
